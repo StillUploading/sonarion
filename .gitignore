@@ -1,0 +1,7 @@
+/target/
+/dist/
+/sonarion
+*.apk
+*.apkm
+/extracted/
+*.log

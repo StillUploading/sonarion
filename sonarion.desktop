@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Sonarion
+Comment=Manage JBL headphones over Bluetooth Low Energy
+Exec=sonarion
+Icon=sonarion
+Terminal=false
+Categories=AudioVideo;Audio;Utility;
